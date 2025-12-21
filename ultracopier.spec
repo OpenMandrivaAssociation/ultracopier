@@ -6,6 +6,7 @@ Group:		File tools
 URL:		https://ultracopier.first-world.info/
 Source:		http://files.first-world.info/ultracopier/%{version}/ultracopier-src-%{version}.tar.bz2
 BuildRoot:	%_tmppath/%{name}-%{version}
+BuildRequires:	make
 BuildRequires:	qt4-devel
 BuildRequires:	desktop-file-utils
 
