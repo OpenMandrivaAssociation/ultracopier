@@ -1,6 +1,6 @@
 Name:		ultracopier
 Version:	0.2.0.16
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		File tools
 URL:		https://ultracopier.first-world.info/
